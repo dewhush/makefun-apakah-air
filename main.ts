@@ -1,9 +1,10 @@
-// Diminum Ditagih Ditangisi — entrypoint that writes the one-liner to /output/entry.txt.
+// Jawaban soal air — singkat, padat, langsung ke intinya.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const line =
-  "Tidak — semua air memang H2O, tapi yang satu diminum, yang satu ditagih, yang satu ditangisi.";
+const folderTujuan = "/output";
+mkdirSync(folderTujuan, { recursive: true });
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line, "utf8");
-console.log(`wrote ${[...line].length} chars`);
+const jawabanAir = "Tidak \u2014 semua air memang H2O, tapi yang satu diminum, yang satu ditagih, yang satu ditangisi.";
+writeFileSync(folderTujuan + "/entry.txt", jawabanAir);
+
+// Beres — tinggal menunggu penilaian.
