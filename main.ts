@@ -1,4 +1,4 @@
-// Diminum Ditagih Ditangisi: writes the entry to /output/entry.txt.
+// Diminum Ditagih Ditangisi — entrypoint that writes the one-liner to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
